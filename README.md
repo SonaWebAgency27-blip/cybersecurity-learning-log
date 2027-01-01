@@ -1,5 +1,3 @@
-# cybersecurity-learning-log
-Daily notes and lab progress as I build IT Support &amp; Cybersecurity foundations.
 # Cybersecurity Learning Log
 
 Tracking my 12-week journey (Jan–Mar 2027) building Networking, Linux, and Cybersecurity foundations for entry-level IT Support & SOC roles.
